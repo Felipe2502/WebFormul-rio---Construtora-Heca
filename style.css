@@ -1,0 +1,341 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    --primary-color1: #171e4a;
+    --primary-color2: #f0f0f0;
+    --primary-color3: #00b1bb;
+    --primary-color4: #5783bc;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-repeat: no-repeat;
+    background-image: url('https://extra.globo.com/incoming/4479502-260-d0c/w976h550-PROP/civil.jpg');
+    background-position: center;
+    background-size: cover;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    overflow-x: hidden;
+}
+
+.logo_heca {
+    max-width: 210px;
+    position: relative;
+    mix-blend-mode: multiply;
+    right: 295%;
+    top: 22px;
+}
+
+nav {
+    background-color: var(--primary-color3);
+    height: 14vh;
+    opacity: 0.8;
+}
+
+li,
+a {
+    display: inline-block;
+    flex-direction: column;
+    text-decoration: none;
+    padding: 0px 11px;
+    position: relative;
+    left: 52%;
+    top: -37px;
+    color: var(--primary-color2);
+}
+
+.cardformulario {
+    float: right;
+    position: relative;
+    top: 40px;
+    right: 10%;
+    background-color: var(--primary-color1);
+    border-radius: 17px;
+    width: 450px;
+    height: 99vh;
+}
+
+form {
+    position: relative;
+    left: 14%;
+    top: 64px;
+}
+
+label {
+    position: relative;
+    top: -7px;
+    color: var(--primary-color2);
+}
+
+input {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 27px;
+    height: 4vh;
+    max-width: 320px;
+    width: 314px;
+    border-radius: 9px;
+}
+
+textarea {
+    height: 18vh;
+    max-width: 320px;
+    width: 314px;
+}
+
+.input_mensagem {
+    position: relative;
+    top: 17px;
+    height: 7vh;
+    cursor: pointer;
+    background-color: var(--primary-color4);
+    color: var(--primary-color2);
+    border: none;
+}
+
+.tituloareas {
+    color: #02376B;
+    position: relative;
+    top: 1319px;
+    left: 41%;
+    font-size: 32px;
+}
+
+.card-saneamento {
+    background-color: #0D355C;
+    border: 1px solid #B6B6B6;
+    border-radius: 10px 10px 50px 10px;
+    padding: 26px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    min-height: 40vh;
+    width: 240px;
+    position: relative;
+    top: 1350px;
+    left: 13%;
+    transition: 400ms all ease-out;
+}
+
+.card-saneamento:hover {
+    background-color: #0067A6;
+}
+
+.saneamento_logo {
+    max-width: 90px;
+    position: relative;
+    right: 114%;
+    top: 36px;
+    mix-blend-mode: multiply;
+}
+
+.titulo_saneamento {
+    text-align: center;
+    position: relative;
+    right: 4%;
+    font-size: 18px;
+    color: var(--primary-color2);
+}
+
+.input_info1 {
+    position: relative;
+    top: 7px;
+    right: 74%;
+    padding: 14px;
+    border-radius: 5px;
+    line-height: 120%;
+    font-weight: 500;
+    font-size: 12px;
+    background-color: #189DFF;
+    color: #FFFFFF;
+    border: none;
+    text-decoration: none;
+    width: 180px;
+    height: 8vh;
+    cursor: pointer;
+}
+
+.card-obrasviarias {
+    background-color: #0D355C;
+    border: 1px solid #B6B6B6;
+    border-radius: 10px 10px 50px 10px;
+    padding: 26px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    min-height: 40vh;
+    width: 240px;
+    position: relative;
+    left: 33%;
+    top: 1094px;
+    transition: 400ms all ease-out;
+}
+
+.card-obrasviarias:hover {
+    background-color: #0067A6;
+}
+
+.infraestrutura_logo {
+    max-width: 110px;
+    position: relative;
+    mix-blend-mode: multiply;
+    top: 30px;
+    right: 90%;
+}
+
+.titulo_obrasviarias {
+    text-align: center;
+    font-size: 18px;
+    position: relative;
+    right: 3%;
+    top: -13px;
+    color: var(--primary-color2);
+}
+
+.input_info2 {
+    padding: 14px;
+    border-radius: 5px;
+    line-height: 120%;
+    font-weight: 500;
+    font-size: 12px;
+    background-color: #189DFF;
+    color: #FFFFFF;
+    border: none;
+    cursor: pointer;
+    width: 180px;
+    height: 8vh;
+    position: relative;
+    right: 72%;
+    top: -1px;
+}
+
+.card-construcaocivil {
+    background-color: #0D355C;
+    border: 1px solid #B6B6B6;
+    border-radius: 10px 10px 50px 10px;
+    padding: 26px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    min-height: 40vh;
+    width: 240px;
+    position: relative;
+    left: 53%;
+    top: 837px;
+    transition: 400ms all ease-out;
+}
+
+.card-construcaocivil:hover {
+    background-color: #0067A6;
+}
+
+.construcao_civil_logo {
+    max-width: 70px;
+    position: relative;
+    right: 145%;
+    top: 18px;
+    mix-blend-mode: multiply;
+}
+
+.titulo_construcao_civil {
+    color: var(--primary-color2);
+    font-size: 18px;
+    padding-left: 2%;
+    position: relative;
+    top: -21px;
+}
+
+.input_info3 {
+    padding: 14px;
+    border-radius: 5px;
+    line-height: 120%;
+    font-weight: 500;
+    font-size: 12px;
+    background-color: #189DFF;
+    color: #FFFFFF;
+    border: none;
+    cursor: pointer;
+    height: 8vh;
+    width: 180px;
+    position: relative;
+    right: 72%;
+    top: 4px;
+}
+
+.card-oleo-gas {
+    background-color: #0D355C;
+    border: 1px solid #B6B6B6;
+    border-radius: 10px 10px 50px 10px;
+    padding: 26px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    min-height: 40vh;
+    width: 240px;
+    position: relative;
+    left: 73%;
+    top: 580px;
+    transition: 400ms all ease-out;
+}
+
+.card-oleo-gas:hover {
+    background-color: #0067A6;
+}
+
+.oleo_gas_logo {
+    max-width: 120px;
+    mix-blend-mode: multiply;
+    position: relative;
+    right: 80%;
+    top: 13px;
+}
+
+.titulo_oleo_gas {
+    color: var(--primary-color2);
+    font-size: 18px;
+    position: relative;
+    left: 1%;
+    top: -33px;
+}
+
+.input_info4 {
+     padding: 14px;
+    border-radius: 5px;
+    line-height: 120%;
+    font-weight: 500;
+    font-size: 12px;
+    background-color: #189DFF;
+    color: #FFFFFF;
+    border: none;
+    cursor: pointer;
+    height: 8vh;
+    width: 180px;
+    position: relative;
+    right: 72%;
+    top: -5px;
+}
+
+.titulo40anos {
+    position: relative;
+    left: 30%;
+    top: 640px;
+    font-size: 32px;
+}
+
+.titulosistema {
+    position: relative;
+    top: 650px;
+    left: 36%;
+}
+
+.paragrafos {
+    font-weight: bold;
+    position: relative;
+    top: 670px;
+    left: 15%;
+}
